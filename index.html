@@ -1,31 +1,53 @@
 ---
 layout: default
-title: Steve Johnson - Full Stack Engineer and Product Developer
+title: Steve Johnson — Apple Apps & Software
 ---
 
+<section class="intro">
+  <h1>Small, offline Apple apps.</h1>
+  <p class="lead">
+    Hi, I'm Steve Johnson. I build focused utilities and games for iPhone, iPad, and Mac —
+    local-first, one-time unlock, zero subscriptions.
+  </p>
+</section>
 
-<h1>Hi, I'm Steve Johnson</h1>
+<section class="app-row">
+  <a class="shot-pair" href="/camerasift/" aria-label="CameraSift screenshots">
+    <img class="shot" src="/assets/camerasift/dashboard.png" alt="CameraSift storage summary dashboard" loading="lazy">
+    <img class="shot" src="/assets/camerasift/similar.png" alt="CameraSift similar photo group swipe view" loading="lazy">
+  </a>
+  <div class="app-copy">
+    <p class="kicker">Photo &amp; Video &middot; iPhone &amp; iPad</p>
+    <h2><a href="/camerasift/">CameraSift</a></h2>
+    <p class="blurb">
+      Clean screenshots, duplicate bursts, blurry shots, large videos, and Live Photos — 100% on-device using Apple Vision and PhotoKit.
+    </p>
+    <div class="facts">
+      <div><strong>Free:</strong> Full library scan, unlimited screenshot cleanup, and 100 non-screenshot cleanups</div>
+      <div><strong>Full unlock ($6.99):</strong> One-time unlock with Family Sharing — zero subscriptions</div>
+    </div>
+    <div class="actions">
+      <a class="text-link strong" href="/camerasift/">Details &rarr;</a>
+    </div>
+  </div>
+</section>
 
-<p>
-  I'm a full stack engineer and product developer.
-  I've <a href="https://www.logicalengine.com">founded a company</a>, built products from the ground up, and <a href="https://www.estimaterocket.com">developed a recurring revenue software business</a>.
-  I love building for the web, using tools like <a href="https://www.ruby-lang.org/en/">Ruby</a>, <a href="https://rubyonrails.org/">Rails</a>, <a href="https://stimulusjs.org/">Stimulus</a>, <a href="https://elixir-lang.org/">Elixir</a>, <a href="https://www.phoenixframework.org/">Phoenix</a>, and <a href="https://hexdocs.pm/phoenix_live_view/Phoenix.LiveView.html">Live View</a>.
-</p>
+<section class="projects-strip">
+  <div>
+    <p class="kicker">Indie Game Studio</p>
+    <h3><a href="https://tidekiln.com">Tidekiln Games</a></h3>
+    <p>
+      Small, offline iPhone games with no ads, no subscriptions, and no tracking — including Mini Golf, Nonograms, and Flowline.
+    </p>
+    <a class="text-link strong" href="https://tidekiln.com">Visit tidekiln.com &rarr;</a>
+  </div>
 
-
-<h3>Articles</h3>
-<ul>
-{% for post in site.posts %}
-  <li>
-    <a href="{{ post.url }}">{{ post.title }}</a>
-  </li>
-{% endfor %}
-</ul>
-
-<h3>Formerly</h3>
-<ul>
-<li><a href="https://www.estimaterocket.com">Estimate Rocket</a></li>
-<li><a href="https://www.logicalengine.com">Logical Engine</a></li>
-<li><a href="https://www.visionaryapps.com/">Visionary Apps</a></li>
-<li><a href="https://www.brillianceweb.com/">Brilliance Business Solutions</a></li>
-</ul>
+  <div>
+    <p class="kicker">In Development</p>
+    <h3>More utilities on the way</h3>
+    <ul class="upcoming-list">
+      <li><strong>PasteTray</strong> — Native Mac &amp; iOS clipboard manager and snippet vault.</li>
+      <li><strong>LastLogged</strong> — One-tap Apple Watch &amp; Dynamic Island last-done tracker.</li>
+    </ul>
+  </div>
+</section>

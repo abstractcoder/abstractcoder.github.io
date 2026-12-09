@@ -1,0 +1,36 @@
+---
+layout: plain
+title: Privacy Policy — Abstract Coder Apps
+---
+
+# Zero Data Collected.
+
+Plain-English privacy policy for Apple utility apps published by Abstract Coder (Steve Johnson), including **CameraSift**.
+
+<div class="detail-band">
+  <p><strong>Summary:</strong> Abstract Coder apps do not collect, store, share, or sell any personal data. We include no third-party ad networks, no trackers, and no analytics SDKs.</p>
+</div>
+
+## 1. Data we collect
+
+None. Our apps never ask for accounts, names, email addresses, contacts, or advertising IDs. Your photos, files, caches, and settings stay strictly on your device (and, where an app offers optional iCloud sync, inside your own private Apple iCloud container).
+
+## 2. On-device processing
+
+Apps like **CameraSift** use native Apple frameworks (PhotoKit, Vision, StoreKit 2) strictly on your device. Your photos, videos, screenshots, and scan indexes never leave your device and are never uploaded to any external server.
+
+## 3. In-App Purchases (Apple App Store)
+
+Optional one-time full unlocks are handled entirely by Apple through built-in StoreKit checkout. Abstract Coder never sees or stores your payment details, Apple Account, or billing address.
+
+## 4. Third-party services
+
+Our apps include no third-party ad networks, crash reporters, tracking SDKs, or social login pop-ups. This website also uses no cookies and no tracking scripts.
+
+## 5. Support emails
+
+If you write to [support@abstractcoder.com](mailto:support@abstractcoder.com), we use your message only to answer your question and never share or sell your contact info.
+
+## 6. Contact
+
+Questions about privacy? Email [support@abstractcoder.com](mailto:support@abstractcoder.com).

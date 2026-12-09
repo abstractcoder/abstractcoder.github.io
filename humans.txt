@@ -3,7 +3,6 @@
 /* TEAM */
 Your title: Steve Johnson
 Site: https://abstractcoder.com
-Twitter: abstractcoder
 Location: Milwaukee, Wisconsin, United States
 
 /* THANKS */
@@ -11,6 +10,5 @@ Hosting: https://github.com
 
 /* SITE */
 Last update: {{ site.time | date: "%Y/%m/%d" }}
-Standards: HTML5, CSS3   
-Components: Jeykll, Toast, Disqus
-Software: TextMate 2, Git, Terminal
+Standards: HTML5, CSS3
+Components: Jekyll

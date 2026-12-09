@@ -1,5 +1,9 @@
-name: AbstractCoder
-description: "Developer / Consultant Steve Johnson's Blog"
+name: Abstract Coder
+description: "Steve Johnson — Independent Apple App Developer & Software Engineer"
 url: https://abstractcoder.com
 highlighter: rouge
 markdown: kramdown
+exclude:
+  - blog
+  - feed.xml
+  - README.md
