@@ -5,7 +5,7 @@ title: Privacy Policy — Abstract Coder Apps
 
 # Zero Data Collected.
 
-Plain-English privacy policy for Apple utility apps published by Abstract Coder (Steve Johnson), including **CameraSift**.
+Plain-English privacy policy for Apple utility apps published by Abstract Coder (Steve Johnson), including **CameraSift** and **PasteTray**.
 
 <div class="detail-band">
   <p><strong>Summary:</strong> Abstract Coder apps do not collect, store, share, or sell any personal data. We include no third-party ad networks, no trackers, and no analytics SDKs.</p>
@@ -17,7 +17,7 @@ None. Our apps never ask for accounts, names, email addresses, contacts, or adve
 
 ## 2. On-device processing
 
-Apps like **CameraSift** use native Apple frameworks (PhotoKit, Vision, StoreKit 2) strictly on your device. Your photos, videos, screenshots, and scan indexes never leave your device and are never uploaded to any external server.
+Apps like **CameraSift** and **PasteTray** use native Apple frameworks (PhotoKit, Vision, SwiftData, CloudKit private database, StoreKit 2) strictly on your device. Your photos, clipboard clips, saved folders, and scan indexes never go to any Abstract Coder or third-party server. Optional iCloud sync in PasteTray uses only your own private Apple iCloud container.
 
 ## 3. In-App Purchases (Apple App Store)
 

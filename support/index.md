@@ -5,7 +5,7 @@ title: Support — Abstract Coder Apps
 
 # Support & FAQ
 
-Questions about **CameraSift** or another Abstract Coder utility app? Email [support@abstractcoder.com](mailto:support@abstractcoder.com).
+Questions about **CameraSift**, **PasteTray**, or another Abstract Coder utility app? Email [support@abstractcoder.com](mailto:support@abstractcoder.com).
 
 ## How do I restore my purchase on a new iPhone, iPad, or Mac?
 
@@ -30,6 +30,14 @@ CameraSift saves the full-resolution still photo (preserving capture date, locat
 ## CameraSift: Why didn’t it find all my photos?
 
 Open **iPhone Settings → Apps → CameraSift → Photos** and confirm access is set to **Full Access** if you want CameraSift to scan your entire library.
+
+## PasteTray: How does iCloud Sync work?
+
+Once unlocked, PasteTray uses your own private Apple iCloud database to sync clipboard history and saved folders across your Mac, iPhone, and iPad. Make sure you are signed into the same Apple Account with iCloud Drive enabled on each device.
+
+## PasteTray: How do I turn off iOS’s “Allow Paste” prompt?
+
+Open **iPhone Settings → Apps → PasteTray → Paste from Other Apps** and choose **Allow**.
 
 ## Contact
 
