@@ -196,6 +196,29 @@ h3 {
   flex-wrap: wrap;
 }
 
+.app-store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.app-store-btn:hover {
+  opacity: 0.86;
+  color: var(--bg);
+}
+
+.detail-actions {
+  margin: 18px 0 24px;
+}
+
 .text-link {
   font-size: 14px;
   font-weight: 500;

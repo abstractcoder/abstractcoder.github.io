@@ -13,6 +13,10 @@ title: CameraSift — Private Photo, Screenshot & Live Photo Cleaner
 
 Reclaim gigabytes from screenshots, duplicates, blurry shots, large videos, and Live Photos — **100% on-device** with **zero subscriptions**.
 
+<div class="actions detail-actions">
+  <a class="app-store-btn" href="https://apps.apple.com/app/id6845205171">Download on the App Store</a>
+</div>
+
 <div class="detail-band">
   <p><strong>Free:</strong> Full on-device storage scan, unlimited screenshot cleanup, and 100 free non-screenshot cleanups.</p>
   <p><strong>Full unlock ($6.99):</strong> One-time purchase with Family Sharing — unlimited duplicate group swiping, blurry shots, large videos, and Live Photo → Still conversion.</p>
