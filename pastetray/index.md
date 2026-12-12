@@ -13,6 +13,10 @@ title: PasteTray — Private Mac, iPhone & iPad Clipboard Vault
 
 Every copy, saved and searchable across your Mac, iPhone, and iPad — **100% local-first** with **optional Private iCloud Sync** and **zero subscriptions**.
 
+<div class="actions detail-actions">
+  <a class="app-store-btn" href="https://apps.apple.com/app/id6845289083">Download on the App Store</a>
+</div>
+
 <div class="detail-band">
   <p><strong>Free:</strong> Mac menu bar app (<code>⌘⇧V</code>), automatic password-manager exclusion, last 25 history clips, 5 saved items in Favorites, plain-text copy, iOS Share Extension, and JSON export.</p>
   <p><strong>Full unlock ($12.99):</strong> One-time Universal purchase for Mac, iPhone, and iPad with Family Sharing — Private iCloud Sync, unlimited history &amp; saved clips, and unlimited custom folders.</p>
